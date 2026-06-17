@@ -1,0 +1,27 @@
+GET http://localhost:9000/products/
+
+# POST http://localhost:9000/products
+# Content-Type: application/json
+ 
+# {
+#   "name": "Wireless Mouse",
+#   "category": "Electronics",
+#   "price": 1200,
+#   "stock": 50
+# }
+
+# POST http://localhost:9000/products
+#  Content-Type: application/json
+ 
+#  {
+#    "price":  75000
+#  }
+
+//DELETE http://localhost:9000/products/3
+
+//GET http://localhost:9000/products
+
+GET http://localhost:9000/products?sort=price
+
+
+
